@@ -175,7 +175,7 @@ AddToMenu Programs    "プログラム"                      Title
 ##+                     "時計..."               　        Exec python3.12 $HOME/bin/aclock.py
 +                     "電卓..."                         Exec xcalc
 +                     "パフォーマンスメータ..."         Exec xterm -e top
-+                     "オーディオツール..."             Popup Audio
+##++                     "オーディオツール..."             Popup Audio
 +                     ""                                Nop
 ##+                     "イメージツール..."               Exec gimp
 ##+                     "写真..."                         Exec nsxiv -t -r $HOME/Pictures
