@@ -175,6 +175,7 @@ AddToMenu Programs    "プログラム"                      Title
 ##+                     "時計..."               　        Exec python3.12 $HOME/bin/aclock.py
 +                     "電卓..."                         Exec xcalc
 +                     "パフォーマンスメータ..."         Exec xterm -e top
++                     "オーディオツール..."             Popup Audio
 +                     ""                                Nop
 ##+                     "イメージツール..."               Exec gimp
 ##+                     "写真..."                         Exec nsxiv -t -r $HOME/Pictures
@@ -226,6 +227,10 @@ AddToMenu Screenshot  "スクリーンショット"                          Tit
 +                     ""                                            Nop
 +                     "5秒後に画面全体..."                          Exec scrot -d 5 -f    $HOME/screenshot%Y%m%d%H%M%S.png
 +                     "5秒後に画面全体(マウスポインタ含む)..."      Exec scrot -p -d 5 -f $HOME/screenshot%Y%m%d%H%M%S.png
+
+AddToMenu Audio       "オーディオツール"                            Title
++                     "時刻指定録音..."                             Exec mlterm -e tcsh -c "$HOME/bin/audio_record.tcsh; stty -icanon; dd bs=1 count=1"
++                     "波形モニター..."                             Exec python3.12 $HOME/bin/audio_monitor.py
 
 # ランチャー(firefox)右クリックメニュー
 AddToMenu firefox_menu
