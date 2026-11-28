@@ -401,7 +401,7 @@
     chmod +x ~/bin/audio_record.tcsh
 
 # 音声波形モニターアプリを作成したい
-    pkg install -y -q ffmpeg py312-numpy py312-matplotlib py312-pyaudio
+    sudo pkg install -y -q ffmpeg py312-numpy py312-matplotlib py312-pyaudio
     cp ./bin/audio_monitor.py ~/bin
 
 # 対話形式の画面を構築したい(bsddialog)
