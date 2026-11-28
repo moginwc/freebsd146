@@ -33,6 +33,7 @@ while ($sleep_sec > 0)
     sleep 1
     @ sleep_sec--
 end
+echo ""
 
 # ----------------------------
 # 録音実行
