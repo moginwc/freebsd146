@@ -30,11 +30,16 @@ if ($target <= $now) then
 endif
 
 # 待機秒数
-@ sleep_sec = $target - $now
-while ($sleep_sec > 0)
-    printf "\r録音開始まで、あと %5d 秒" $sleep_sec
+while (1)
+    set now = `date "+%s"`
+    @ sleep_sec = $target - $now
+
+    if ($sleep_sec <= 0) then
+        break
+    endif
+
+    printf "\r開始まで残り %5d 秒" $sleep_sec
     sleep 1
-    @ sleep_sec--
 end
 echo ""
 
