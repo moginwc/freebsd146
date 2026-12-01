@@ -4,6 +4,9 @@
 set now_time = `date "+%H:%M:%S"`
 echo "現在の時刻: ${now_time}"
 
+# 端末のバックスペース設定
+stty erase ^H
+
 # ----------------------------
 # 対話形式でパラメータ入力
 # ----------------------------
@@ -59,3 +62,8 @@ ffmpeg \
 
 set now_time = `date "+%H:%M:%S"`
 echo "録音終了: $now_time"
+
+# おわり
+echo ""
+echo -n "何かキーを押してください."
+stty -icanon -echo ; dd bs=1 count=1 >& /dev/null
