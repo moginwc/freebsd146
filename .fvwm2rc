@@ -229,7 +229,7 @@ AddToMenu Screenshot  "スクリーンショット"                          Tit
 +                     "5秒後に画面全体(マウスポインタ含む)..."      Exec scrot -p -d 5 -f $HOME/screenshot%Y%m%d%H%M%S.png
 
 AddToMenu Audio       "オーディオツール"                            Title
-+                     "時刻指定録音..."                             Exec mlterm -e tcsh -c "$HOME/bin/audio_record.tcsh; stty -icanon; dd bs=1 count=1"
++                     "時刻指定録音..."                             Exec mlterm -e tcsh -c "$HOME/bin/audio_record.tcsh"
 +                     "波形モニター..."                             Exec python3.12 $HOME/bin/audio_monitor.py
 
 # ランチャー(firefox)右クリックメニュー
