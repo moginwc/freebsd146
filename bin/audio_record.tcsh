@@ -51,7 +51,6 @@ echo "録音開始: $now_time"
 set filename = "rec_`date "+%Y%m%d_%H%M"`.mp4"
 
 # 録音
-set START = `date +%s.%N` ; \
 ffmpeg \
   -f oss -i /dev/dsp0 \
   -f lavfi -i color=color=black:size=640x240 \
@@ -59,7 +58,7 @@ ffmpeg \
     [0:a]showwaves=s=640x120:mode=line:rate=25:colors=lime[wave]; \
     [1:v][wave]overlay=0:H/2, \
     drawtext=fontfile=/usr/local/share/fonts/ipa/ipag.otf: \
-      text='%{pts\:localtime\:$START}':fontsize=32:fontcolor=white:x=48:y=48\
+      text='%{localtime}':fontsize=32:fontcolor=white:x=48:y=48\
   " \
   -c:v libx264 -c:a aac \
   -t `expr $duration \* 60` \
