@@ -51,6 +51,11 @@
                 "Title": "radiko",
                 "URL": "https://radiko.jp/",
                 "Placement": "toolbar"
+            },
+            {
+                "Title": "JST Clock",
+                "URL": "https://www.nict.go.jp/JST/JST5.html",
+                "Placement": "toolbar"
             }
         ],
         "Preferences": {
