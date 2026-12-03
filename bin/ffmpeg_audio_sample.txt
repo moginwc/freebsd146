@@ -10,7 +10,6 @@ ffmpeg -y \
   output.mp4
 
 # 時刻＋波形付き録音
-set START = `date +%s.%N` ; \
 ffmpeg -y \
   -f oss -i /dev/dsp0 \
   -f lavfi -i color=color=black:size=640x240 \
@@ -18,7 +17,7 @@ ffmpeg -y \
     [0:a]showwaves=s=640x120:mode=line:rate=25:colors=lime[wave]; \
     [1:v][wave]overlay=0:H/2, \
     drawtext=fontfile=/usr/local/share/fonts/ipa/ipag.otf: \
-      text='%{pts\:localtime\:$START}':fontsize=32:fontcolor=white:x=48:y=48\
+      text='%{localtime}':fontsize=32:fontcolor=white:x=48:y=48\
   " \
   -c:v libx264 -c:a aac \
   -t 00:00:30 \
