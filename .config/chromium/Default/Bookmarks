@@ -41,6 +41,11 @@
             "name": "radiko",
             "type": "url",
             "url": "https://radiko.jp/"
+         }, {
+            "id": "13",
+            "name": "JST Clock",
+            "type": "url",
+            "url": "https://www.nict.go.jp/JST/JST5.html"
          } ],
          "id": "1",
          "name": "ブックマーク バー",
