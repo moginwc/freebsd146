@@ -1,4 +1,4 @@
 [Desktop Entry]
 Type=Application
-Name=バイナリーダンプ
-Exec=mlterm -e tcsh -c 'jhexdump.pl %F | less -E ; stty -icanon; dd bs=1 count=1'
+Name=バイナリーダンプ jhexdump.pl
+Exec=mlterm -e tcsh -c 'jhexdump.pl %F | less'
