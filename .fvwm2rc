@@ -165,7 +165,7 @@ AddToMenu Programs    "プログラム"                      Title
 +                     "端末エミュレータ 80x24..."       Exec mlterm --title=端末エミュレータ
 +                     "端末エミュレータ 132x24..."      Exec mlterm --geometry=132x24 --title=端末エミュレータ
 +                     ""                                Nop
-##+                     "ファイルマネージャ..."           Exec dbus-run-session thunar
+##+                     "ファイルマネージャ..."           Exec thunar
 ##+                     "テキストエディタ..."             Exec leafpad --tab-width=4
 #+                     "メールツール..."                 Exec sylpheed
 ##+                     "メールツール..."                 Exec chrome --no-default-browser-check https://mail.google.com/mail/
