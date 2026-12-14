@@ -16,6 +16,7 @@
         use_jp_keyboard "Keyboard layout: 106 JP (Default: 101 US)" off \
         enable_numlock "Enable NumLock for X (Default: Off)" off \
         use_volume_keys "Use volume keys (Default: ALT+CTRL+↑,↓,M)" off \
+        --output-separator " " \
         > /dev/tty ) >& /dev/stdout`
 
 #----------
