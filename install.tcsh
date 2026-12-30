@@ -389,7 +389,7 @@
     cp ./bin/pixel_loupe.py ~/bin
     sed -i '' '/^[^#].*Exec lupe /s/^/#/' ~/.fvwm2rc
 
-# アナログ時計アプリを作成したい
+# 15-x. アナログ時計アプリを作成したい
      cp ./bin/aclock.py ~/bin
      sed -i '' '/^[^#].*Exec xclock /s/^/#/' ~/.fvwm2rc
 
@@ -397,19 +397,19 @@
     cp ./bin/jhexdump.* ~/bin
     chmod +x ~/bin/jhexdump.pl
 
-# マイク端子から、予約時刻・録音時間を指定して録音したい
+# 15-x. マイク端子から、予約時刻・録音時間を指定して録音したい
     cp ./bin/audio_record.tcsh ~/bin
     chmod +x ~/bin/audio_record.tcsh
 
-# 音声波形モニターアプリを作成したい
+# 15-x. 音声波形モニターアプリを作成したい
     sudo pkg install -y -q ffmpeg py312-numpy py312-matplotlib py312-pyaudio
     cp ./bin/audio_monitor.py ~/bin
 
-# 対話形式の画面を構築したい(bsddialog)
+# 15-x. 対話形式の画面を構築したい(bsddialog)
     cp ./bin/dialog_rdp.tcsh ~/bin
     chmod +x ~/bin/dialog_rdp.tcsh
 
-# ストレージデバイスの情報をGUIで確認したい
+# 15-x. ストレージデバイスの情報をGUIで確認したい
     sudo pkg install -y -q smartmontools
     cp ./bin/diskutility.py ~/bin
 	sudo mv ./bin/diskutility_sudo.tcsh /usr/local/sbin
