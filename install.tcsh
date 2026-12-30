@@ -409,6 +409,19 @@
     cp ./bin/dialog_rdp.tcsh ~/bin
     chmod +x ~/bin/dialog_rdp.tcsh
 
+# ストレージデバイスの情報をGUIで確認したい
+    sudo pkg install -y -q smartmontools
+    cp ./bin/diskutility.py ~/bin
+	sudo mv ./bin/diskutility_sudo.tcsh /usr/local/sbin
+	sudo chmod 775 /usr/local/sbin/diskutility_sudo.tcsh
+	sudo chown root:wheel /usr/local/sbin/diskutility_sudo.tcsh
+
+    set addstr = "pcuser ALL=(root) NOPASSWD: /usr/local/sbin/diskutility_sudo.tcsh"
+    grep -F -- "$addstr" /usr/local/etc/sudoers > /dev/null
+    if ( $status != 0 ) then
+        echo "$addstr" | sudo tee -a /usr/local/etc/sudoers
+    endif
+
 # おまけ. 文字コード表
     cp -r ./html ~
 
