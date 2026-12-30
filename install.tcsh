@@ -163,7 +163,7 @@
     sed -i '' 's/^"//g' ~/.vimrc
 
 # 5-3.特定のコマンドは、パスワードなしでsudoを実行したい(visudoの設定)
-    set addstr = "pcuser ALL=NOPASSWD: /sbin/shutdown"
+    set addstr = "pcuser ALL=(root) NOPASSWD: /sbin/shutdown"
     grep -F -- "$addstr" /usr/local/etc/sudoers > /dev/null
     if ( $status != 0 ) then
         echo "$addstr" | sudo tee -a /usr/local/etc/sudoers
