@@ -32,3 +32,4 @@ usr/local/lib/firefox/distribution/policies.json
 usr/local/share/ghostscript/10.07.1/Resource/CIDFont
 usr/local/share/ghostscript/10.07.1/Resource/Font
 usr/local/share/ghostscript/10.07.1/Resource/Init/cidfmap
+usr/local/sbin/diskutility_sudo.tcsh
